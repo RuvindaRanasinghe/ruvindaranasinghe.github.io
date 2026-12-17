@@ -2,7 +2,7 @@
 
 ### Senior Software Engineer \| Tech Lead 
 
-I'm a Senior Software Engineer \/ Tech Lead with **10+ years of experience**
+I'm a Senior Software Engineer / Tech Lead with **10+ years of experience**
 designing, developing, and delivering scalable backend and full-stack
 applications across **iGaming, Atlassian Plugins, Hospitality, and FinTech** domains.
 
@@ -10,7 +10,7 @@ I enjoy solving engineering problems, designing distributed
 systems, building reliable APIs, integrating third-party platforms, and
 improving application performance. I have worked with international,
 distributed teams and delivered software remotely for companies in
-Australia and Cyprus \/ Bulgaria.
+Australia and Cyprus / Bulgaria.
 
 -   🔭 **Focus areas:** Fullstack engineering, distributed systems,
     microservices, APIs, and cloud-based applications
@@ -21,11 +21,11 @@ Australia and Cyprus \/ Bulgaria.
 
 ## 🌱 Technologies
 
-**Backend** - Node.js (Express.js \/ NestJS), TypeScript, Java (Spring Boot), Hibernate, TypeORM, REST APIs, Kafka, Redis, EJS
+**Backend** - Node.js (Express.js / NestJS), TypeScript, Java (Spring Boot), Hibernate, TypeORM, REST APIs, Kafka, Redis, EJS
 
 **Frontend** - React.js, Svelte, Redux, Storybook
 
-**Cloud & Infrastructure** - AWS (Lambda \/ S3 \/ SQS \/ SNS \/ Event Bridge \/ EC2)
+**Cloud & Infrastructure** - AWS (Lambda / S3 / SQS / SNS / Event Bridge / EC2)
 
 **Databases** - MongoDB, MySQL, Oracle SQL
 
